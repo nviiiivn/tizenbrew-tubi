@@ -1,0 +1,11 @@
+{
+  "name": "tizenbrew-tubi",
+  "version": "1.0.0",
+  "description": "TizenBrew module that opens Tubi's own Samsung TV web app (for TVs whose store won't install apps).",
+  "packageType": "mods",
+  "appName": "Tubi",
+  "websiteURL": "https://ott-samsung.tubitv.com/",
+  "main": "inject.js",
+  "keys": ["MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaRewind", "MediaFastForward", "MediaTrackPrevious", "MediaTrackNext", "ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue"],
+  "license": "MIT"
+}
